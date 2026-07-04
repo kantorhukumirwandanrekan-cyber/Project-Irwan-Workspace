@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/peradi-portal-register/"
+title = "Portal MUSCAB II PERADI"
+version = "1.0.0"
+id = "artifacts/peradi-portal-register"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/peradi-portal-register/" ]
+localPort = 21188
+
+[services.development]
+run = "pnpm --filter @workspace/peradi-portal-register run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/peradi-portal-register", "run", "build" ]
+publicDir = "artifacts/peradi-portal-register/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21188"
+BASE_PATH = "/peradi-portal-register/"

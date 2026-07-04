@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "KuENfFp9EKlavXE-lpwsh"
+uri = "file://attached_assets/HANDOFF-AGENT13.md"
+type = "text"
+title = "HANDOFF-AGENT13 — Rekapan Lengkap + Memory + Pending"
+
+[[outputs]]
+id = "wZf242Pxzmvl4Ss12NUA3"
+uri = "file://peradi-muscab-deploy.tar.gz"
+type = "unspecified"
+title = "peradi-muscab-deploy.tar.gz — Source code lengkap (1.8MB)"
